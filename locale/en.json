@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "GitHub MCP",
+    "description": "Connects to the official GitHub MCP server so the assistant can use GitHub tools for repositories, issues, pull requests, and more.",
+    "detail": "docs/DETAIL.md"
+  }
+}

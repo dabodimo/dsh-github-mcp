@@ -1,0 +1,14 @@
+# Connects the official GitHub MCP Server (local stdio binary) through DSH's bundled MCP client.
+# Authentication: interactive GitHub OAuth in the browser (official binary, token kept in memory).
+- insert:
+    - id: github-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      inject: [credentials]
+      config:
+        serverName: github
+        transport: stdio
+        command: 'C:/Users/Dabodimo/.dsh/tools/github-mcp-server/extracted/github-mcp-server.exe'
+        args: ['stdio']
+        startupTimeoutMs: 180000
+        toolCallTimeoutMs: 600000
+        failOnStartupError: true

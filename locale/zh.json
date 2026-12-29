@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "GitHub MCP",
+    "description": "连接 GitHub 官方 MCP 服务器，让助手使用仓库、议题、拉取请求等 GitHub 工具。",
+    "detail": "docs/DETAIL.md"
+  }
+}

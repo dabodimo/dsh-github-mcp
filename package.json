@@ -1,0 +1,36 @@
+{
+  "name": "@local/dsh-github-mcp",
+  "version": "1.0.0",
+  "description": "DeepSeek Harness plugin bundle that connects the official GitHub MCP Server over local stdio with browser OAuth.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "author": "dabodimo",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "mcp",
+    "github-mcp-server"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dabodimo/dsh-github-mcp.git"
+  },
+  "exports": {
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
+

@@ -1,0 +1,9 @@
+node_modules/
+*.log
+.env
+.credentials*
+*.zip
+*.exe
+*.tgz
+.DS_Store
+Thumbs.db

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#1e293b"/></linearGradient></defs>
+  <rect width="800" height="420" fill="url(#bg)"/>
+  <g transform="translate(320 110) scale(1.25)">
+    <rect width="128" height="128" rx="28" fill="#111827" stroke="#334155" stroke-width="2"/>
+    <g fill="none" stroke="#f8fafc" stroke-width="8" stroke-linecap="round"><path d="M54 40H42a24 24 0 0 0 0 48h12"/><path d="M74 40h12a24 24 0 0 1 0 48H74"/></g>
+    <path d="M48 64h32" stroke="#38bdf8" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <text x="400" y="325" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="36" font-weight="700" fill="#f8fafc">GitHub MCP</text>
+  <text x="400" y="362" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-size="16" fill="#94a3b8">Repositories · Issues · Pull requests</text>
+</svg>
